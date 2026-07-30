@@ -1,12 +1,12 @@
 server:
   port: ${PORT:8080}
   servlet:
-    context-path: /information
+    context-path: /wms
 
 logging: 
   file:
     path: .
-    name: logs/${spring.application.name:phonebook-service}.log
+    name: logs/${spring.application.name:wms-service}.log
   level: 
     '[com.evertcode]': INFO
     '[org.hibernate]': ERROR
@@ -19,6 +19,6 @@ logging:
 
 spring: 
   application:
-    name: phonebook-service
+    name: wms-service
   main: 
     banner-mode: "off"

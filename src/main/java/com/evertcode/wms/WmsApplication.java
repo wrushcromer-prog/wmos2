@@ -1,13 +1,13 @@
-package com.evertcode.phonebook;
+package com.evertcode.wms;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PhonebookApplication {
+public class WmsApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PhonebookApplication.class, args);
+		SpringApplication.run(WmsApplication.class, args);
 	}
 
 }
